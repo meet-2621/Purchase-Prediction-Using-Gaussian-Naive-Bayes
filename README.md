@@ -63,7 +63,7 @@ This visualization shows how well the model predicted purchase decisions.
 1. Clone this repository:
    ```bash
    Install dependencies:
-
+https://github.com/meet-2621/Purchase-Prediction-Using-Gaussian-Naive-Bayes
 2. pip install pandas numpy matplotlib scikit-learn
 
 
